@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>تصميم البرامج</title>
+<meta property="og:type" content="website">
+<meta property="og:title" content="تصميم البرامج">
+<meta property="og:description" content="شرح بالفيديو واختبارات وعملي في تصميم برامج الحاسب الآلي — الفصل الأول والفصل الثاني.">
+<meta property="og:image" content="cover.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="stars" class="stars-container"></div>
+
+<header class="page-identity">
+    <div class="id-inner">
+        <img class="book-cover" src="cover.jpg" alt="غلاف كتاب تصميم برامج الحاسب الآلي">
+        <div class="id-text">
+            <h1 class="platform-title">تصميم البرامج</h1>
+            <p class="book-title">تصميم برامج الحاسب الآلي</p>
+            <p class="book-meta">د. إيمان محمد حجاج</p>
+            <p class="book-meta">كلية الحاسبات والذكاء الاصطناعي — جامعة حلوان</p>
+        </div>
+    </div>
+</header>
+
+<nav class="nav-scroll" id="chapter-nav"></nav>
+
+<div class="main-tabs">
+    <button class="main-btn active" onclick="showTab('study', this)">📖 الشرح</button>
+    <button class="main-btn" onclick="showTab('practical', this)">🧪 العملي</button>
+    <button class="main-btn" onclick="showTab('quiz', this)">📝 الاختبار</button>
+</div>
+
+<main>
+    <section id="study-sec" class="content-sec">
+        <h2 id="ch-title" class="ch-title"></h2>
+        <div id="chapter-video"></div>
+        <div class="progress-wrap">
+            <div class="progress-bar"><span id="progress-fill"></span></div>
+            <span id="progress-text" class="progress-text"></span>
+        </div>
+        <div id="study-area"></div>
+    </section>
+
+    <section id="practical-sec" class="content-sec" style="display:none">
+        <h2 class="ch-title">🧪 ركن العملي</h2>
+        <div id="practical-video"></div>
+        <div id="practical-area"></div>
+    </section>
+
+    <section id="quiz-sec" class="content-sec" style="display:none">
+        <h2 class="ch-title">📝 الاختبار</h2>
+        <div id="quiz-modes"></div>
+        <div id="quiz-runner" style="display:none">
+            <div class="runner-head">
+                <button type="button" class="back-btn" onclick="backToModes()">↩︎ كل الاختبارات</button>
+                <span id="quiz-mode-title" class="quiz-mode-title"></span>
+            </div>
+            <form id="quiz-form" onsubmit="return false"><div id="quiz-area"></div></form>
+            <button type="button" class="check-btn" id="quiz-check-btn" onclick="checkAnswers()">تصحيح الاختبار ✅</button>
+            <div id="quiz-score" class="score-display"></div>
+        </div>
+    </section>
+</main>
+
+<footer class="footer">
+    <div class="bubble">
+        <span class="round-btn" onclick="window.scrollTo({top:0, behavior:'smooth'})" title="للأعلى">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 11l-5-5-5 5M17 18l-5-5-5 5"/></svg>
+        </span>
+        <span class="footer-text">تصميم البرامج — مذاكرة مرتبة ✨</span>
+        <span class="round-btn" id="theme-icon" onclick="toggleTheme()" title="تغيير المظهر"></span>
+    </div>
+</footer>
+
+<script src="content-1.js"></script>
+<script src="content-2.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
