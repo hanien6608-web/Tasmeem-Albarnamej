@@ -163,7 +163,7 @@ function renderPractical() {
                 ${p.page ? `<span class="example-page">ص ${p.page}</span>` : ''}
             </div>
             ${p.problem ? `<div class="example-problem">${p.problem}</div>` : ''}
-            ${(p.steps && p.steps.length) ? `<ol class="example-steps">${p.steps.map(s => `<li>${s}</li>`).join('')}</ol>` : ''}
+            ${(p.steps && p.steps.length) ? `<div class="example-steps">${p.steps.map((s, si) => `<div class="step"><span class="step-n">${si + 1}</span><span class="step-t" dir="auto">${s}</span></div>`).join('')}</div>` : ''}
             ${p.answer ? `<div class="example-answer">النتيجة: ${p.answer}</div>` : ''}
         </div>`).join('');
 }
